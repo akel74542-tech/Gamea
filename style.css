@@ -1,0 +1,12 @@
+body{
+margin:0;
+background:#000;
+overflow:hidden;
+}
+
+canvas{
+image-rendering: pixelated;
+display:block;
+margin:auto;
+background:#1a1a1a;
+}
